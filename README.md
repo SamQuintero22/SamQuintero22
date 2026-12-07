@@ -7,8 +7,8 @@
 
 Hi! I'm Samuel, a Computer Science student at the National University of Río Cuarto (UNRC), Argentina.
 
-I'm particularly interested in **compilers**, **simulation**, and **numerical methods**.
+Interested in software engineering, object-oriented design, working with databases, and systems modeling and simulation.
 
-### 🛠️ Tech Stack
+### 🛠️ Tools
 
-<img src="https://skillicons.dev/icons?i=java,python,c,haskell,bash,linux,postgrees" />
+<img src="https://skillicons.dev/icons?i=java,python,c,haskell,docker,postgres,linux" />
