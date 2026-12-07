@@ -1,5 +1,5 @@
 ## Hi there 👋
-<img src="https://capsule-render.vercel.app/api?type=waving&color=5B6B8C&height=150&section=header&text=Samuel%20Quintero&fontColor=ffffff&fontSize=36" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=5B6B8C&height=150 />
 
 <h2 align="center">Hey there! 👋</h2>
 
