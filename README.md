@@ -1,6 +1,5 @@
 ## Hi there 👋
-<img src="https://capsule-render.vercel.app/api?type=waving&color=5B6B8C&height=150 />
-
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=5B6B8C&height=120&section=header" width="100%" />
 <h2 align="center">Hey there! 👋</h2>
 
 ---
