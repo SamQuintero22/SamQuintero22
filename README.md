@@ -9,8 +9,6 @@ Hi! I'm Samuel, a Computer Science student at the National University of Río Cu
 
 I'm particularly interested in **compilers**, **simulation**, and **numerical methods**.
 
-I enjoy learning new technologies and turning ideas into functional projects.
-
 ### 🛠️ Tech Stack
 
-<img src="https://skillicons.dev/icons?i=java,python,c,haskell,bash,linux,git" />
+<img src="https://skillicons.dev/icons?i=java,python,c,haskell,bash,linux,postgrees" />
