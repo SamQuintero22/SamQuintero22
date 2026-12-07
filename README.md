@@ -1,7 +1,5 @@
 ## Hi there 👋
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1500&color=5B6B8C&center=true&vCenter=true&width=420&lines=Computer+Science+student;Compilers+%7C+Simulation+%7C+Numerical+methods" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=5B6B8C&height=150&section=header&text=Samuel%20Quintero&fontColor=ffffff&fontSize=36" width="100%" />
 
 <h2 align="center">Hey there! 👋</h2>
 
