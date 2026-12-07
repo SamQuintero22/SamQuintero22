@@ -1,9 +1,8 @@
-## Hi there 👋
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1500&color=5B6B8C&center=true&vCenter=true&width=420&lines=Welcome,+world!" />
 </p>
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
 Hi! I'm Samuel, a Computer Science student at the National University of Río Cuarto (UNRC), Argentina.
 
